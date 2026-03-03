@@ -1,0 +1,11 @@
+/* Reset index.css as styles are now handled within App.jsx components */
+:root {
+  color-scheme: dark light;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
